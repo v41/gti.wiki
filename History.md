@@ -1,0 +1,13 @@
+# Brief History of Indonesia
+## Old Kingdoms (-1509)
+### Hinduism Kingdom (500-)
+### Buddhism Kingdom (800-)
+### Islamic Kingdom (1300-)
+## Colonization (1509-1945)
+### Portuguese & Spanish (1509-1602)
+### Dutch (1602-1800)
+### Dutch (1800-1942)
+### Japanese (1942-1945)
+## Free Country (1945-1966)
+## New Order (1966-1998)
+## Reform (1998- )
